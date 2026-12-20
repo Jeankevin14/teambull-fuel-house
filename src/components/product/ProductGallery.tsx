@@ -67,14 +67,14 @@ export default function ProductGallery({
           <div className="w-full shrink-0" aria-hidden={slide !== 0}>
             <ProductImage
               product={product}
-              className="h-80 md:h-96"
+              className="h-96 md:h-[32rem]"
               letterSize="text-7xl"
             />
           </div>
 
           {nutritionImage && !nutritionBroken && (
             <div className="w-full shrink-0" aria-hidden={slide !== 1}>
-              <div className="relative flex h-80 items-center justify-center bg-white p-2 md:h-96">
+              <div className="relative flex h-96 items-center justify-center bg-white p-2 md:h-[32rem]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={nutritionImage}
