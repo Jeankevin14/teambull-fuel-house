@@ -57,6 +57,10 @@ const BY_IMAGE: Record<string, string> = {
   "lipo6-intense": "lipo6-intense-nutrition",
   "black-spider-25-ephedra": "black-spider-25-ephedra-nutrition",
   "on-micronised-creatine-citrus-orange": "on-micronised-creatine-citrus-orange-nutrition",
+  // both Wellcore creatine flavours share one pack label; it is the same panel
+  "wellcore-creatine-kiwi-kick": "wellcore-creatine-nutrition",
+  "wellcore-creatine-watermelon-wave": "wellcore-creatine-nutrition",
+  "muscleblaze-wrath-x-fruit-fury": "muscleblaze-wrath-x-fruit-fury-nutrition",
 };
 
 /**
