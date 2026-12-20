@@ -61,6 +61,10 @@ const BY_IMAGE: Record<string, string> = {
   "wellcore-creatine-kiwi-kick": "wellcore-creatine-nutrition",
   "wellcore-creatine-watermelon-wave": "wellcore-creatine-nutrition",
   "muscleblaze-wrath-x-fruit-fury": "muscleblaze-wrath-x-fruit-fury-nutrition",
+  "gibbon-my-whey-latte": "gibbon-my-whey-latte-nutrition",
+  "gibbon-my-whey-strawberry-cheesecake": "gibbon-my-whey-strawberry-cheesecake-nutrition",
+  "muscletech-advanced-whey-triple-chocolate": "muscletech-advanced-whey-triple-chocolate-nutrition",
+  "muscle-gears-advanced-whey": "muscle-gears-advanced-whey-nutrition",
 };
 
 /**
