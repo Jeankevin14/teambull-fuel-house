@@ -64,6 +64,7 @@ const BY_IMAGE: Record<string, string> = {
   "muscletech-advanced-whey-triple-chocolate": "muscletech-advanced-whey-triple-chocolate-nutrition",
   "muscle-gears-advanced-whey": "muscle-gears-advanced-whey-nutrition",
   "gibbon-my-whey-real-chocolate": "gibbon-my-whey-real-chocolate-nutrition",
+  "muscleblaze-wrath-x-fruit-fury": "muscleblaze-wrath-x-fruit-fury-nutrition",
   "muscleblaze-biozyme-performance-whey-rich-chocolate": "muscleblaze-biozyme-performance-whey-rich-chocolate-nutrition",
 };
 
