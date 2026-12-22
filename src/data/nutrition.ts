@@ -39,7 +39,6 @@ const BY_IMAGE: Record<string, string> = {
   "gibbon-creatine-monohydrate": "gibbon-creatine-monohydrate-nutrition",
   "natures-move-coq10-100": "natures-move-coq10-100-nutrition",
   "natures-move-nac-600": "natures-move-nac-600-nutrition",
-  "natures-move-multivitamin-women": "natures-move-multivitamin-women-nutrition",
   "wellbeing-probiotic-prebiotic": "wellbeing-probiotic-prebiotic-nutrition",
   "rc-lcarnitine-3000-mixed-berry": "rc-lcarnitine-3000-mixed-berry-nutrition",
   "rc-lcarnitine-3000-pink-lemonade": "rc-lcarnitine-3000-pink-lemonade-nutrition",
