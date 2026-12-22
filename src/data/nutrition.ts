@@ -38,6 +38,7 @@ const BY_IMAGE: Record<string, string> = {
   "bpi-multivitamin-vital-nutrients": "bpi-multivitamin-vital-nutrients-nutrition",
   "gibbon-creatine-monohydrate": "gibbon-creatine-monohydrate-nutrition",
   "natures-move-coq10-100": "natures-move-coq10-100-nutrition",
+  "natures-move-multivitamin-men": "natures-move-multivitamin-men-nutrition",
   "natures-move-nac-600": "natures-move-nac-600-nutrition",
   "wellbeing-probiotic-prebiotic": "wellbeing-probiotic-prebiotic-nutrition",
   "rc-lcarnitine-3000-mixed-berry": "rc-lcarnitine-3000-mixed-berry-nutrition",
