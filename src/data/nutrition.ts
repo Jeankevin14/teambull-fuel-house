@@ -58,7 +58,7 @@ const BY_IMAGE: Record<string, string> = {
   "on-micronised-creatine-citrus-orange": "on-micronised-creatine-citrus-orange-nutrition",
   // both Wellcore creatine flavours share one pack label; it is the same panel
   "wellcore-creatine-kiwi-kick": "wellcore-creatine-nutrition",
-  "wellcore-creatine-watermelon-wave": "wellcore-creatine-nutrition",
+  "wellcore-creatine-fruit-fusion": "wellcore-creatine-nutrition",
   "gibbon-my-whey-latte": "gibbon-my-whey-latte-nutrition",
   "gibbon-my-whey-strawberry-cheesecake": "gibbon-my-whey-strawberry-cheesecake-nutrition",
   "muscletech-advanced-whey-triple-chocolate": "muscletech-advanced-whey-triple-chocolate-nutrition",
