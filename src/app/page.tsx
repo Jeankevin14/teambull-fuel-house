@@ -16,6 +16,7 @@ import Tilt from "@/components/fx/Tilt";
 import type { Metadata } from "next";
 import ChristmasOnly from "@/components/christmas/ChristmasOnly";
 import SnowDrift from "@/components/christmas/SnowDrift";
+import ComingSoonBanner from "@/components/offer/ComingSoonBanner";
 
 /** The home page is the one route with no pageMeta() call, so it states its own
  *  canonical. Without this it inherited a relative one that resolved to /index. */
@@ -56,6 +57,8 @@ function FeaturedSkeleton() {
 export default function Home() {
   return (
     <>
+      <ComingSoonBanner />
+
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-b from-white to-red-50">
         <ChristmasOnly>
