@@ -33,7 +33,7 @@ export const NEW_YEAR_OFFER = {
   kicker: "Combo deal",
 
   /** What the pair costs together in this offer, in rupees. */
-  price: 6699,
+  price: 6700,
 
   /**
    * The products in the deal. `id` comes from src/data/products.ts — the photo

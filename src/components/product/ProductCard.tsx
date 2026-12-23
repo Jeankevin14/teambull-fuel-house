@@ -44,10 +44,10 @@ export default function ProductCard({ product }: { product: Product }) {
               </ChristmasOnly>
             </span>
           )}
-          {product.madeIn === "USA" && (
+          {(product.madeIn === "USA" || product.designedIn === "USA") && (
             // top right, because the stock badges own the top left
             <span className="absolute right-3 top-3">
-              <MadeInUsa overlay />
+              <MadeInUsa overlay variant={product.madeIn === "USA" ? "made" : "designed"} />
             </span>
           )}
         </Link>

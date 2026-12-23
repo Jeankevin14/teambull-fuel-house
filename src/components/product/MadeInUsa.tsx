@@ -1,9 +1,18 @@
 /**
- * The MADE IN USA mark.
+ * The USA mark, in two wordings.
+ *
+ * variant "made"     -> MADE IN USA.     Only for packs that say the product is
+ *                       manufactured in the USA. Driven by `madeIn: "USA"`.
+ * variant "designed" -> DESIGNED IN USA. For packs that say "designed and
+ *                       developed in the USA" but are made elsewhere, which is
+ *                       most American brands sold in India. Driven by
+ *                       `designedIn: "USA"`.
+ *
+ * Getting these two mixed up is a false country-of-origin claim, so always read
+ * the country off the pack before setting either one.
  *
  * It is drawn rather than photographed, so it stays sharp at any size and on
- * any screen, and it is driven by `madeIn: "USA"` in the catalogue — so adding
- * it to another product, or taking it off one, is a one-word change.
+ * any screen.
  *
  * `overlay` is the version that sits on top of a pack photo; the plain one sits
  * in the page next to the product name.
@@ -41,7 +50,14 @@ function Flag({ className = "" }: { className?: string }) {
   );
 }
 
-export default function MadeInUsa({ overlay = false }: { overlay?: boolean }) {
+export default function MadeInUsa({
+  overlay = false,
+  variant = "made",
+}: {
+  overlay?: boolean;
+  variant?: "made" | "designed";
+}) {
+  const designed = variant === "designed";
   // The pack photos sit on black today and may sit on white tomorrow, so the
   // badge on the photo is a white pill with its own hairline: it reads either way.
   const skin = overlay
@@ -50,12 +66,12 @@ export default function MadeInUsa({ overlay = false }: { overlay?: boolean }) {
 
   return (
     <span
-      title="Made in the USA"
+      title={designed ? "Designed and developed in the USA" : "Made in the USA"}
       className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 ${skin}`}
     >
       <Flag className="h-3 w-[22px]" />
       <span className="font-display text-[10px] font-bold uppercase leading-none tracking-[0.12em]">
-        Made in USA
+        {designed ? "Designed in USA" : "Made in USA"}
       </span>
     </span>
   );

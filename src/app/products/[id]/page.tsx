@@ -145,7 +145,9 @@ async function ProductDetails({ params }: { params: Promise<{ id: string }> }) {
         </h1>
         <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-2 text-muted">
           <span>by {product.brand}</span>
-          {product.madeIn === "USA" && <MadeInUsa />}
+          {(product.madeIn === "USA" || product.designedIn === "USA") && (
+            <MadeInUsa variant={product.madeIn === "USA" ? "made" : "designed"} />
+          )}
         </p>
         <p className="mt-6 text-muted">{product.description}</p>
         <ProductPurchase product={product} />

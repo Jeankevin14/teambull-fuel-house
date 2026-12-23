@@ -87,7 +87,6 @@ export function nutritionImageFor(image?: string): string | undefined {
  * label can replace it; no values have been invented for these.
  */
 export const NUTRITION_NEEDS_REVIEW = [
-  "syntha6-chocolate-milkshake",
   "gibbon-whey-strawberry-cheesecake",
   "psychotic-watermelon",
   // second picture is the pack's details panel, not a nutrition facts table
