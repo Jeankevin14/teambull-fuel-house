@@ -36,6 +36,7 @@ export const CATEGORIES = [
   "Vitamins",
   "Fish Oil",
   "Wellness",
+  "Protein Snacks",
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];

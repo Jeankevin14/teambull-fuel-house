@@ -13,7 +13,7 @@
 //  belong on the product page once the real label exists.
 
 export const COMING_SOON = {
-  show: true,
+  show: false,
 
   kicker: "Launching soon",
   title: "Protein Brownie",
