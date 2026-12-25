@@ -69,6 +69,7 @@ export default function ProductGallery({
               product={product}
               className="h-96 md:h-[32rem]"
               letterSize="text-7xl"
+              card={false}
             />
           </div>
 

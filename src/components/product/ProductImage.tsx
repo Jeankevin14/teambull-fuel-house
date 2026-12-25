@@ -19,15 +19,21 @@ export default function ProductImage({
   className = "h-48",
   letterSize = "text-4xl",
   sizes = "(max-width: 768px) 100vw, 33vw",
+  card = true,
 }: {
   product: Product;
   className?: string;
   letterSize?: string;
   /** what width the picture is actually drawn at, so the browser fetches that size */
   sizes?: string;
+  /** false on the big product-page picture, so it keeps the tall `image` */
+  card?: boolean;
 }) {
   // no photo yet? show a sample picture for the category until a real one is added
-  const src = product.image || SAMPLE_BY_CATEGORY[product.category];
+  const src =
+    (card ? product.cardImage : undefined) ||
+    product.image ||
+    SAMPLE_BY_CATEGORY[product.category];
   // SVGs are not served through the Next image optimizer (it rejects them), and
   // uploaded photos or links can live on any address: both use a plain <img>.
   const plain = Boolean(src) && (!src.startsWith("/images/") || src.endsWith(".svg"));

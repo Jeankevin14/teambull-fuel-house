@@ -14,6 +14,10 @@ export type Product = {
   mrp?: number; // the MRP printed on the pack. Leave out when there is none, or when it equals our price.
   description: string;
   image?: string; // e.g. "/images/whey-2kg.jpg" (file inside public/images)
+  /** Optional wide version used ONLY on the small product card, whose picture
+   *  box is about 1.86:1. A tall or square `image` leaves white space there.
+   *  The big picture on the product page still uses `image`. */
+  cardImage?: string;
   flavours?: string[]; // e.g. ["Chocolate", "Vanilla"]
   sizes?: ProductSize[]; // e.g. [{ label: "1kg", price: 1999 }, { label: "2kg", price: 3499 }]
   inStock?: boolean; // set to false to show "Out of stock"
