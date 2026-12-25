@@ -6,6 +6,7 @@ import Link from "next/link";
 import { PRODUCTS } from "@/data/products";
 import { SITE } from "@/config/site";
 import { NEW_YEAR_OFFER, offerEndsAt, offerIsOn } from "@/config/newyear";
+import { claimPopupSlot } from "@/lib/popupSlot";
 
 /*  A NOTE ON THE COLOURS IN THIS FILE
  *
@@ -15,25 +16,6 @@ import { NEW_YEAR_OFFER, offerEndsAt, offerIsOn } from "@/config/newyear";
  *  be dark, so it uses exact colours like bg-[#0c0a0a] instead. Do not swap
  *  them back to the usual Tailwind names or the poster turns pink again.
  */
-
-/** Shown once per visit. sessionStorage, so a new visit shows it again. */
-const SEEN_KEY = "tfh-newyear-offer-seen";
-
-/** Private browsing can make storage throw, and a popup is never worth an error. */
-function seenThisVisit() {
-  try {
-    return sessionStorage.getItem(SEEN_KEY) === "1";
-  } catch {
-    return false;
-  }
-}
-function rememberSeen() {
-  try {
-    sessionStorage.setItem(SEEN_KEY, "1");
-  } catch {
-    /* nothing to do: the popup simply shows again on the next page */
-  }
-}
 
 const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
@@ -110,16 +92,15 @@ export default function NewYearOffer() {
   const save = normal - NEW_YEAR_OFFER.price;
   const pct = normal > 0 ? Math.round((save / normal) * 100) : 0;
 
-  const close = useCallback(() => {
-    setOpen(false);
-    rememberSeen();
-  }, []);
+  const close = useCallback(() => setOpen(false), []);
 
   const live = !left.over && offerIsOn() && items.length >= 2;
 
   // The poster opens itself once per visit, after the page has painted.
   useEffect(() => {
-    if (!live || !NEW_YEAR_OFFER.popupOnOpen || seenThisVisit()) return;
+    // claimPopupSlot keeps this from landing on top of the launch poster:
+    // whichever component asks first gets the one popup this visit.
+    if (!live || !NEW_YEAR_OFFER.popupOnOpen || !claimPopupSlot()) return;
     const t = setTimeout(() => setOpen(true), 700);
     return () => clearTimeout(t);
   }, [live]);

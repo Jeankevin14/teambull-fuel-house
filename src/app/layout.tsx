@@ -9,6 +9,7 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import ChristmasOnly from "@/components/christmas/ChristmasOnly";
 import Snowfall from "@/components/christmas/Snowfall";
+import LaunchPopup from "@/components/offer/LaunchPopup";
 import NewYearOffer from "@/components/offer/NewYearOffer";
 import CartDrawer from "@/components/layout/CartDrawer";
 import { OG_IMAGE } from "@/lib/seo";
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <ChristmasOnly>
               <Snowfall />
             </ChristmasOnly>
+            <LaunchPopup />
             <NewYearOffer />
           </CartProvider>
         </UserProvider>
