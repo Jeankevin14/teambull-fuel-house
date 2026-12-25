@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import type { Product } from "@/types";
-import { CATEGORIES } from "@/config/site";
+import { CATEGORIES, NEW_CATEGORIES } from "@/config/site";
+import NewBadge from "@/components/ui/NewBadge";
 import { startingPrice } from "@/lib/products";
 import ProductCard from "./ProductCard";
 import Reveal from "@/components/fx/Reveal";
@@ -95,13 +96,22 @@ export default function ProductGrid({ products }: { products: Product[] }) {
           All
         </Link>
         {CATEGORIES.map((c) => (
-          <Link
-            key={c}
-            href={`/products?category=${encodeURIComponent(c)}`}
-            className={pill(active === c)}
-          >
-            {c}
-          </Link>
+          <span key={c} className="relative inline-block">
+            <Link
+              href={`/products?category=${encodeURIComponent(c)}`}
+              className={`block ${pill(active === c)}`}
+            >
+              {c}
+            </Link>
+            {NEW_CATEGORIES.includes(c) && (
+              // Wrapped rather than positioned directly: NewBadge sets its own
+              // `relative`, which would beat an `absolute` passed in here.
+              // The tag is decoration, so clicks pass through to the button.
+              <span className="pointer-events-none absolute -right-1.5 -top-2">
+                <NewBadge className="shadow-sm" />
+              </span>
+            )}
+          </span>
         ))}
       </div>
 

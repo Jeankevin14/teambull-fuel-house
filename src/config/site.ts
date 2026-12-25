@@ -40,3 +40,9 @@ export const CATEGORIES = [
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];
+
+/**
+ * Categories that get a red NEW tag on their filter button.
+ * Take a name out of this list once it is not new any more.
+ */
+export const NEW_CATEGORIES: Category[] = ["Protein Snacks"];
